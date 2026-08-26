@@ -14,24 +14,19 @@ const PROFILE = {
 
   /* --- 1. IDENTITÉ & LIENS ------------------------------------------------ */
   meta: {
-    name: "[VOTRE NOM COMPLET]",
-    initials: "[XX]",                       // ex : "KA" — sert de logo
+    name: "[ATINKPAKPE Aïtchédji Achille]",
+    initials: "[AA]",                       // ex : "KA" — sert de logo
     tagline: {
       fr: "Statistique appliquée · Données & numérique · Management de projets",
       en: "Applied Statistics · Data & Digital · Project Management"
     },
-    location: { fr: "Parakou, Bénin", en: "Parakou, Benin" },
-    email: "[votre.email@exemple.com]",
-    linkedin: "[https://www.linkedin.com/in/votre-profil]",
-    github: "",                             // laisser "" pour masquer le lien
-    phone: "",                              // optionnel, laisser "" pour masquer
-    cvUrl: "assets/docs/CV.pdf",            // déposez votre CV à cet emplacement
-    siteUrl: "https://votre-nom.github.io/portfolio/",
-    photo: "assets/img/photo.jpg",          // [PHOTO PROFESSIONNELLE À AJOUTER]
-    availableFrom: {
-      fr: "Candidat au Master · Rentrée [À COMPLÉTER]",
-      en: "Master's applicant · [À COMPLÉTER] intake"
-    }
+    location: { fr: "Porto-Nonvo, Bénin", en: "Porto-Novo, Benin" },
+    email: "[achilleatinkpakpe@gmail.com]",
+    linkedin: "[https://www.linkedin.com/in/a%C3%AFtch%C3%A9dji-achille-atinkpakpe-5a2a27338/]",
+    github: "AchilleAhissou",                             // laisser "" pour masquer le lien
+    phone: "(229) 0153 988 354",                              // optionnel, laisser "" pour masquer
+    cv: "CV_Achille.pdf",            // déposez votre CV à cet emplacement
+    photo: "Photo_identité.jpg",          // [PHOTO PROFESSIONNELLE À AJOUTER]
   },
 
   /* --- 2. LES TROIS AXES -------------------------------------------------- */
